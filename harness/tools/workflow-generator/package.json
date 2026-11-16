@@ -1,0 +1,8 @@
+{
+  "name": "workflowarena-workflow-generator-validation",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {"test": "node --test validator.test.mjs"},
+  "dependencies": {"acorn": "8.15.0", "ajv": "8.17.1"}
+}

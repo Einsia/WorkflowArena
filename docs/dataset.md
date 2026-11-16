@@ -11,6 +11,8 @@ WorkflowArena contains 145 tasks across eight domains and 17 task forms. Every t
 | `configs/` | Frozen task set, benchmark constants and the paper's 25 model configurations |
 | `evaluation/tasks/<task-id>/` | Verifier entry point, evaluator Docker context, tests, rubrics and references |
 | `evaluation/runtime/` | Shared media image locks, recovered build recipes and judge setup |
+| `harness/` | Workflow definitions, MCP interface, execution runtime, CLI adapters and software tests |
+| `orchestrator/` | Task runner connecting released packages to isolation and native grading |
 | `results/` | Paper-reported aggregate tables and analysis figures |
 | `docs/` | Dataset documentation, original paper figures and figure source hashes |
 | `scripts/` | Input preparation, integrity checks and Harbor package assembly |

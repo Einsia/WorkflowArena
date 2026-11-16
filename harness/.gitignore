@@ -1,0 +1,8 @@
+.vendor/
+runs/
+workflows/generated/
+node_modules/
+*.local.json
+__pycache__/
+*.pyc
+.venv/

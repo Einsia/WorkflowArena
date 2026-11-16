@@ -6,7 +6,7 @@ WorkflowArena evaluates how agents organize and execute realistic, long-horizon 
 
 ![WorkflowArena task coverage and representative deliverables](docs/assets/overview.png)
 
-[Paper](https://arxiv.org/abs/2611.12856) · [Citation](#citation) · [Task index](benchmark/manifest.jsonl) · [Data and setup](#prepare-and-verify) · [Paper results](results/README.md) · [Paper figures](docs/figures.md) · [Evaluation](evaluation/README.md)
+[Paper](https://arxiv.org/abs/2611.12856) · [Citation](#citation) · [Task index](benchmark/manifest.jsonl) · [Data and setup](#prepare-and-verify) · [Paper results](results/README.md) · [Paper figures](docs/figures.md) · [Evaluation](evaluation/README.md) · [Workflow & harness](harness/README.md) · [Run tasks](orchestrator/README.md)
 
 ## Benchmark
 
@@ -88,6 +88,8 @@ configs/                   # Task set, benchmark constants and paper configurati
 evaluation/
   tasks/<task-id>/          # Scorers, acceptance rules, rubrics and references
   runtime/                 # Media image locks, build recipes and judge setup
+harness/                   # Workflow definitions, MCP runtime and native CLI adapters
+orchestrator/              # Task execution, isolation and native grading entry point
 results/                   # Paper-reported aggregate tables and analysis figures
 docs/                      # Dataset documentation and paper figures
 scripts/                   # Preparation, integrity checks and task assembly
@@ -144,13 +146,17 @@ python3 scripts/materialize_tasks.py \
 
 Omit `--tasks` to assemble all 145 tasks. [Assembly documentation](docs/dataset.md#prepare-and-assemble) covers file verification, disk use and the resulting layout. Build each Dockerfile with its containing directory as the context.
 
+## Run with Workflow
+
+Install the [harness dependencies and pinned CLI runtimes](harness/README.md#installation), then use the [task runner](orchestrator/README.md) for main, single-agent, static-transfer or dynamic-transfer execution. [Workflow definitions and examples](harness/prompts/workflow-definition.md) document the shared interface. Run outputs belong outside this checkout.
+
 ## Evaluation and sources
 
 Keep evaluator files separate from solver-visible inputs and follow each task's shared or separate verifier configuration. Absolute paths such as `/workspace` and `/tests` refer to task containers. [Evaluation documentation](evaluation/README.md) describes acceptance criteria and the solver/evaluator boundary.
 
 Task source records distinguish original acquisition hashes from source-identity checks. Finance packages include `environment/public/SOURCE.json` records for all 154 supplied reports. Source-specific licenses and attribution accompany the inputs; see [source notices](NOTICE.md).
 
-This repository contains task data, evaluation materials and paper-reported aggregates. Execution frameworks, per-task experimental records, participant submissions and development logs are outside this release.
+This repository contains task data, evaluation materials, the Workflow runtime and task runner, and paper-reported aggregates. Per-task experimental records, participant submissions, credentials and development logs are not included.
 
 ## Citation
 

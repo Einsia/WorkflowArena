@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Documented WorkflowInput",
+  "type": "object",
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "script"
+      ]
+    },
+    {
+      "required": [
+        "scriptPath"
+      ]
+    },
+    {
+      "required": [
+        "name"
+      ]
+    }
+  ],
+  "properties": {
+    "script": {
+      "type": "string",
+      "maxLength": 524288
+    },
+    "scriptPath": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "resumeFromRunId": {
+      "type": "string",
+      "pattern": "^wf_[a-z0-9-]{6,}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "args": {}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "base_url": "https://api.example.com/v1",
+  "key": "REPLACE_WITH_YOUR_PROVIDER_KEY",
+  "models": ["gpt-6-astra"],
+  "wire_api": "responses"
+}
