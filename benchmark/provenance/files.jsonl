@@ -35514,7 +35514,7 @@
 {"path":"harness/scripts/evaluation_registry.py","bytes":6894,"sha256":"d8ae8979a7611e5590a6ead730ea118cb86fdc4815ef2c04c5ddfe232ebb2b73"}
 {"path":"harness/scripts/execute_workflows.py","bytes":28471,"sha256":"55baec9e37cf85e9178808fc3adefa7bfe34b25d0c74d895d2c30eff29da84c4"}
 {"path":"harness/scripts/generate_workflows.py","bytes":29383,"sha256":"50930a01ff62fa678c8441f3bafe21abc1d66d7fc97815551e0009283373c21b"}
-{"path":"harness/scripts/harbor_benchmark.py","bytes":29794,"sha256":"0f6c752a974441621586fc1085d33d948f6e61b3e00bf849ac566710d8b4e2bd"}
+{"path":"harness/scripts/harbor_benchmark.py","bytes":30321,"sha256":"93f3d7e933ab1e97520a85195bae4cdce464773e64addbbaee945be5b85ee7e0"}
 {"path":"harness/scripts/harness_adapters.py","bytes":12203,"sha256":"a2bbf9547eda9c0dd5f12496f609f33eca362d18107d144af33a4e2ae1e22a08"}
 {"path":"harness/scripts/messages_responses_adapter.py","bytes":15242,"sha256":"be0913ad425b2cd1121d8ba1d06e39b1e5f03406b561e8176faa25ea79d693da"}
 {"path":"harness/scripts/release_tasks.py","bytes":3218,"sha256":"f4d05d0fdd6c5da3177b27d60620a169b154d86c2211f5d2c90cf60762a39638"}
@@ -35536,7 +35536,7 @@
 {"path":"harness/tests/test_execution_cancellation.py","bytes":2630,"sha256":"d9cc03974b22bed667d078cb83c254dd7317b953d3b8033155dbcf68eafe2845"}
 {"path":"harness/tests/test_native_agent_policy.py","bytes":7275,"sha256":"fe23fd329a69a2c0786c84555ef8bfe388461bd02812bf1632a55d2308f0a81c"}
 {"path":"harness/tests/test_public_runner.py","bytes":5370,"sha256":"6a219757191d07c9cc31bf81bb6b0832e42a288112ec149ffdd6c9083352473d"}
-{"path":"harness/tests/test_release_tasks.py","bytes":1667,"sha256":"5941a1bcf786ba8faf0aec2dac88443877ed6ca647dfb727171aa6188facd70b"}
+{"path":"harness/tests/test_release_tasks.py","bytes":4176,"sha256":"8e99d500826ce1f74866fe00ece397f1d65c052777df6616b27a2a3657f335bc"}
 {"path":"harness/tests/test_threaded_tls_server.py","bytes":1872,"sha256":"970b9e18a369751578b2137e7415a932acc841de6519670b35a2bd77b5c10bc8"}
 {"path":"harness/tests/test_tool_solver.py","bytes":10845,"sha256":"eeb368ff968f472fd6638709c686474da25c8782925a462e48cfefeb7898c71a"}
 {"path":"harness/tests/test_worker_sessions.py","bytes":5131,"sha256":"0dfb7c009b21e9dad7f47429fa430a4d2d6d009173d3c70f137cef497fe744af"}
@@ -35559,7 +35559,7 @@
 {"path":"harness/tools/workflow-runtime/schema.mjs","bytes":976,"sha256":"eb86f3883032360d465e530879dbf1eda469f42f8269a03f40e605ef68202bb6"}
 {"path":"harness/tools/workflow-runtime/sessions.test.mjs","bytes":1182,"sha256":"b3ee3b324b22156db2bff86d5fc29bcbd985c26b2c5be28343d8299e18958557"}
 {"path":"harness/tools/workflow-runtime/workflow-invocation.schema.json","bytes":744,"sha256":"0b091825874aaab06a5f8c96479f7d39a8f391b604d1cd43e451631ca24ddc49"}
-{"path":"orchestrator/README.md","bytes":3654,"sha256":"6174711c00bc5c778786bd6ade8cc57a841a76e720d03a7590d8d707fed659c5"}
+{"path":"orchestrator/README.md","bytes":3782,"sha256":"432fc4bacb011d971ec13083b4157f0b07e1f369a638da9be10ffb3d205c5834"}
 {"path":"orchestrator/run.py","bytes":5543,"sha256":"12a248d2ab6c13e4cd4717cea55aed3d96a141f583e22157a8d4155d1966f0dd"}
 {"path":"results/README.md","bytes":600,"sha256":"ad68cac2ac5f2ea4c7701e34b174fa4ce7df1c2f2daa13f8e5e8260e3082b984"}
 {"path":"results/behavior/README.md","bytes":2058,"sha256":"d922e375c795ba7f8d7d3e10641c65576530409740777afd86ce3ffb783381b8"}

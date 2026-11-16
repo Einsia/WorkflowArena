@@ -16,7 +16,7 @@ python3 -B orchestrator/run.py \
 
 `--prepare-only` builds the task and worker images and creates the clean workspace without calling a model. Use a fresh output directory for the subsequent full run. `--mode single` disables Workflow delegation. `--skip-evaluation` saves execution outputs without invoking a verifier.
 
-The task adapter verifies the released solver/evaluator bytes, assembles an ignored private snapshot, builds the solver image from `environment/` only, and creates a fresh Git workspace. Verifiers remain outside the solver mounts. Grading begins only after managed model containers have stopped; shared-verifier tasks then receive `/tests`, while separate-verifier tasks receive only the declared artifacts.
+The task adapter verifies the released solver/evaluator bytes, assembles an ignored private snapshot, builds the solver image from `environment/` only, and creates a fresh Git workspace. Task-specific library installation directories and warmed compiler caches are copied into fresh writable mounts for each trial. Verifiers remain outside the solver mounts. Grading begins only after managed model containers have stopped; shared-verifier tasks then receive `/tests`, while separate-verifier tasks receive only the declared artifacts.
 
 For content and 3D grading, set `WORKFLOWARENA_JUDGE_CONFIG` to an external JSON file following [media judge setup](../evaluation/runtime/media/README.md). It is mounted only in the verifier. These verifiers use a public Docker network to reach Gemini; model worker networks remain restricted to their broker relay. Missing judge credentials or evaluator failures produce errors, not zero scores. The native reward and detailed acceptance fields are retained; continuous score alone is not a resolved flag.
 

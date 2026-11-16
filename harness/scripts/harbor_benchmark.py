@@ -558,7 +558,16 @@ def package(task, version=None):
 
 
 def overrides(task):
-    return {}
+    # These tasks rebuild installed libraries or reuse image-warmed compiler caches.
+    # Extract fresh writable copies per trial; keep the remaining image read-only.
+    writable = {
+        'WFA-SWE-007': ['/usr/local/lib/python3.11/site-packages'],
+        'WFA-SWE-008': ['/usr/local/lib/python3.12/site-packages'],
+        'WFA-SWE-012': ['/app/target'],
+        'WFA-SWE-013': ['/root/.cache/go-build'],
+        'WFA-SWE-017': ['/root/.cache/go-build'],
+    }
+    return {'writable_paths': writable[task]} if task in writable else {}
 
 
 def eligibility(cfg, meta, *, defer_judge=False):
